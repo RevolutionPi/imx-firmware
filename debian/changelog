@@ -1,3 +1,12 @@
+imx-firmware (6.18.20-2.0.0-1+deb13+2) trixie; urgency=medium
+
+  * fix(deb): link to generic repo source in debian/copyright
+  * fix(deb): update copyright years
+  * fix(deb): don't install LICENSE.txt file
+  * fix(deb): use up-to-date LA_OPT_NXP_Software_License
+
+ -- Thomas Böhler <t.boehler@kunbus.com>  Fri, 18 Dec 2026 14:21:33 +0100
+
 imx-firmware (6.18.20-2.0.0-1+deb13+1) trixie; urgency=medium
 
   [ Sherry Sun ]
