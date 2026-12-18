@@ -3,7 +3,7 @@ Upstream-Name: imx-firmware
 Source: https://github.com/nxp-imx/imx-firmware
 
 Files: *
-Copyright: 2023, NXP B.V.
+Copyright: 2024, NXP B.V.
 License: LA_OPT_NXP_Software_License
 
 Files: debian/*
@@ -68,19 +68,19 @@ License: LA_OPT_NXP_Software_License
  interests entitled to vote for the election of directors or other persons
  performing similar functions. An entity is considered an Affiliate only so long
  as such Control exists.
- 1.2	"Authorized System" means either (i) Licensee’s hardware product
+ 1.2    "Authorized System" means either (i) Licensee’s hardware product
  which incorporates an NXP Product or (ii) Licensee’s software program which
  is used exclusively in connection with an NXP Product and with which the
  Licensed Software will be integrated.
- 1.3.	"Derivative Work" means a work based upon one or more pre-existing
+ 1.3.   "Derivative Work" means a work based upon one or more pre-existing
  works.  A work consisting of editorial revisions, annotations, elaborations, or
  other modifications which, as a whole, represent an original work of
  authorship, is a Derivative Work.
- 1.4	"Intellectual Property Rights" means any and all rights under statute,
+ 1.4    "Intellectual Property Rights" means any and all rights under statute,
  common law or equity in and under copyrights, trade secrets, and patents
  (including utility models), and analogous rights throughout the world,
  including any applications for and the right to apply for, any of the foregoing.
- 1.5	"NXP Product" means a hardware product (e.g. a microprocessor,
+ 1.5    "NXP Product" means a hardware product (e.g. a microprocessor,
  microcontroller, sensor or digital signal processor) and/or services (e.g.
  cloud platform services) supplied directly or indirectly from NXP or an NXP
  Affiliate, unless there is a product specified in the Software Content
@@ -99,14 +99,14 @@ License: LA_OPT_NXP_Software_License
  rights in Section 2.2 and not in 2.3.  If you are expressly granted the
  distribution license in Section 2.3 in the Software Content Register, then you
  are granted the rights in both Section 2.2 and 2.3.
- 2.2.	Standard License.  Subject to the terms and conditions of this
+ 2.2.   Standard License.  Subject to the terms and conditions of this
  Agreement, NXP grants you a worldwide, personal, non-transferable,
  non-exclusive, non-sublicensable license, solely for the development of an
  Authorized System:
- (a)	to use and reproduce the Licensed Software (and its Derivative Works
+ (a)    to use and reproduce the Licensed Software (and its Derivative Works
  prepared under the license in Section 2.2(b)) solely in combination with a NXP
  Product; and
- (b)	for Licensed Software provided to you in source code form (human
+ (b)    for Licensed Software provided to you in source code form (human
  readable), to prepare Derivative Works of the Licensed Software solely for use
  in combination with a NXP Product.
  You may not distribute or sublicense the Licensed Software to others under the
@@ -123,19 +123,19 @@ License: LA_OPT_NXP_Software_License
  Agreement, NXP grants you a worldwide, personal, non-transferable,
  non-exclusive, non-sublicensable license solely in connection with your
  manufacturing and distribution of an Authorized System:
- (a)	to manufacture (or have manufactured), distribute, and market the
+ (a)    to manufacture (or have manufactured), distribute, and market the
  Licensed Software (and its Derivative Works prepared under the license in
  2.2(b)) in object code (machine readable format) only as part of, or embedded
  within, Authorized Systems and not on a standalone basis solely for use in
  combination with a NXP Product.  Notwithstanding the foregoing, those files
  marked as .h files ("Header files") may be distributed in source or object code
  form, but only as part of, or embedded within Authorized Systems; and
- (b)	to copy and distribute as needed, solely in connection with an
+ (b)    to copy and distribute as needed, solely in connection with an
  Authorized System and for use in combination with a NXP Product,
  non-confidential NXP information provided as part of the Licensed Software for
  the purpose of maintaining and supporting Authorized Systems with which the
  Licensed Software is integrated.
- 2.4	Separate license grants to Third Party Software, or other terms
+ 2.4    Separate license grants to Third Party Software, or other terms
  applicable to the Licensed Software if different from those granted in this
  Section 2, are contained in Appendix A. The Licensed Software may be
  accompanied by a Software Content Register which will identify that portion of
@@ -402,7 +402,7 @@ License: LA_OPT_NXP_Software_License
  prior written approval of NXP, which approval will not be unreasonably withheld
  or delayed. NXP may assign this Agreement, or any part of this Agreement, in
  its sole discretion.
- 25.	PRIVACY. By agreeing to this Agreement and/or utilizing the Licensed
+ 25.    PRIVACY. By agreeing to this Agreement and/or utilizing the Licensed
  Software, Licensee consents to use of certain personal information, including
  but not limited to name, email address, and location, for the purpose of
  NXP’s internal analysis regarding future software offerings.  NXP’s
