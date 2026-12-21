@@ -1,3 +1,12 @@
+imx-firmware (6.6.52-2.2.0-1+deb12+2) bookworm; urgency=medium
+
+  * fix(deb): link to generic repo source in debian/copyright
+  * fix(deb): update copyright years
+  * fix(deb): don't install LICENSE.txt file
+  * fix(deb): use up-to-date LA_OPT_NXP_Software_License
+
+ -- Thomas Böhler <t.boehler@kunbus.com>  Mon, 21 Dec 2026 10:05:35 +0100
+
 imx-firmware (6.6.52-2.2.0-1+deb12+1) bookworm; urgency=medium
 
   [ Luke Wang ]
